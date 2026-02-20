@@ -1,0 +1,6 @@
+{
+  "login" : "your_login",
+  "text_file": "upload_file.txt",
+  "image_file": "upload_file.jpg",
+  "new_extension": ".jpg"
+}

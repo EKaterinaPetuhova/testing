@@ -1,0 +1,8 @@
+{
+  "start_url": "https://disk.yandex.ru/",
+  "api_url": "https://cloud-api.yandex.net/v1/disk/",
+  "headers": {
+    "Authorization": "OAuth your_token",
+    "Accept": "application/json"
+  }
+}

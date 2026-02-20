@@ -1,0 +1,11 @@
+{
+  "browser": "chrome",
+  "url": "https://demoqa.com/",
+  "options": [
+    "--incognito",
+    "--lang=en",
+    "--start-maximized"
+  ],
+  "load_strategy": "eager",
+  "timeout": 15
+}

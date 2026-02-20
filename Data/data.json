@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "first_name": "Katy",
+      "last_name": "Petukhova",
+      "age": 22,
+      "email": "katy.pet@example.com",
+      "salary": 80000,
+      "department": "IT"
+    },
+    {
+      "first_name": "Dany",
+      "last_name": "Skakun",
+      "age": 22,
+      "email": "dany.skak@company.com",
+      "salary": 100000,
+      "department": "Mobile"
+    },
+    {
+      "first_name": "Mike",
+      "last_name": "Johnson",
+      "age": 35,
+      "email": "mike.j@tech.org",
+      "salary": 75000,
+      "department": "Finance"
+    }
+  ],
+  "age": 22,
+  "date": "February 29",
+  "file": "sampleFile.jpeg",
+  "alert_text": "You clicked a button",
+  "confirm_text": "Do you confirm action?",
+  "prompt": "Please enter your name",
+  "text_parent_frame": "Parent frame",
+  "text_child_frame": "Child Iframe",
+  "tab": "/sample"
+}
